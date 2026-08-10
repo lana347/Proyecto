@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crea Tu Mundo 🌎</title><link rel="stylesheet" href="styles.css">
+</head><body>
+<div class="app">
+<header><div><small>WORLD BUILDER // PROTOTIPO</small><h1>CREA TU MUNDO 🌎</h1><p>Construye y descubre cómo reacciona tu mundo.</p></div>
+<div><button id="new">＋ Nuevo mundo</button><button id="save">💾 Guardar</button></div></header>
+<main>
+<aside class="panel"><h3>CONSTRUIR</h3><div id="tools" class="tools"></div>
+<h3>ACCIONES</h3><button id="erase">🗑️ Borrar</button> <button id="clear">↺ Limpiar</button>
+<div class="tip">💡 Combina elementos: agua + naturaleza, casas + carreteras, ciudad + energía.</div></aside>
+<section class="panel worldbox"><div class="worldhead"><b id="name">MI MUNDO</b><span id="msg">Selecciona un elemento.</span></div><div id="world" class="world"></div><small>🖱️ Haz clic en las casillas para construir.</small></section>
+<aside class="panel"><h3>CENTRO DE CONTROL</h3><div class="level">NIVEL <b id="level">1</b><div class="bar"><i id="xp"></i></div><small id="xptext">0 / 100 XP</small></div>
+<div id="stats"></div><h3>DESBLOQUEOS</h3><div id="unlocks"></div><h3>LOGROS</h3><div id="achievements"></div></aside>
+</main></div>
+<script src="app.js"></script></body></html>
